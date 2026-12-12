@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-021825-E261-KortewegDeVriesEigenvalueCollisionContinuation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Establish or refute the following local description of Problem 9. Consider every common level $(E,J)$ and every nontrivial maximal interval $I$ of $\\{a\\in\\mathbb R:P(a)\\ge 0\\}$. The triangular region consists of the ordered pairs $\\lambda_1>\\lambda_2$ with both eigenvalues in $I$. Describe how its Hamiltonian trajectories and its portions of the common level attach along the diagonal, including when the separation polynomial has a multiple root there.\n\nUse $x=-w/2$, $y=w^2/4-z$, $s=p_w-xp_z$ and $v=p_z$. Thus the diagonal is $y=0$, the distinct real region is $y>0$, and the nonreal region is $y<0$. Put\n$$G(x,y)=c'(x)+\\frac{c^{(3)}(x)}6y+\\frac{c^{(5)}(x)}{120}y^2,\\qquad C(x,y)=c(x)+\\frac{c''(x)}2y+\\frac{c^{(4)}(x)}{24}y^2.$$\nThe proposed model for the whole common level, with its topology from phase space, is\n$$sv=E-G(x,y),\\qquad s^2+yv^2=2\\bigl(xE-J-C(x,y)\\bigr).$$\nShow that the chart identifies the original flow with $\\dot x=-v/2$, $\\dot y=-s$, $\\dot s=G_x/2$, $\\dot v=G_y$. At $y=0$, the model should consist of the points with $s\\ne 0$, $s^2=2P(x)$ and $sv=E-c'(x)$, together with the points with $s=0$, $P(x)=0$ and $E=c'(x)$, where any $v$ is allowed in the latter case.\n\nProve the proposed attachment criteria in the full phase space. The closure of the triangular portion of the level meets $y=0$ in exactly the diagonal points of the model with $x\\in I$. Among these points, a point also belongs to the closure of the nonreal portion of the same level precisely when at least one of the following holds.\n\n- $s\\ne 0$.\n- $c''(x)<0$ and $v^2=-c''(x)$.\n- $c''(x)=0$ and at least one of $c^{(3)}(x)\\ne 0$, $c^{(4)}(x)=0$, or $v=0$ holds.\n\nFor any trajectory in this triangular portion that approaches $(\\lambda_1,\\lambda_2)=(a,a)$ at a finite original Hamiltonian time, show that it has a finite phase-space limit and a unique local continuation on the same level, in either direction of time. Give the contact behavior for every diagonal phase point. With $t=0$ at the collision and $t$ measured in forward Hamiltonian time, the leading term of $y(t)$ should be as follows, with all conditions evaluated at the collision point.\n\n- For $s\\ne 0$ it is $-st$.\n- For $s=0$ and $c''(x)\\ne 0$ it is $-c''(x)t^2/4$.\n- For $s=c''(x)=0$ and $c^{(3)}(x)\\ne 0$ it is $c^{(3)}(x)vt^3/24$ if $v\\ne 0$, and $(c^{(3)}(x))^2t^4/576$ if $v=0$.\n- For $s=c''(x)=c^{(3)}(x)=0$ and $v\\ne 0$ it is $-c^{(4)}(x)v^2t^4/192$ if $c^{(4)}(x)\\ne 0$, and $c^{(5)}(x)v^3t^5/1920$ if $c^{(4)}(x)=0$.\n- For $s=v=c''(x)=c^{(3)}(x)=0$ the trajectory is locally stationary.\n\nHere a leading term $kt^n$ means $y(t)/t^n\\to k$ as $t\\to 0$ through nonzero times. The sign and order distinguish crossing from tangency and determine the sides of the diagonal on which the continued germ lies.",
+          "title": "Trajectory and Liouville fiber continuation at an eigenvalue collision in the Korteweg–de Vries reduction",
+          "value": "Determine whether and how finite Hamiltonian trajectories continue across a repeated eigenvalue and determine how the corresponding parts of the Liouville fibers attach in the original phase space."
+        },
+        "zh": {
+          "statement": "证明或否证以下对原文第九题的局部刻画。取任意公共能级 $(E,J)$ 和 $\\{a\\in\\mathbb R:P(a)\\ge 0\\}$ 中任意含两个不同点的极大区间 $I$。两个特征值都在 $I$ 内且 $\\lambda_1>\\lambda_2$ 的有序对构成三角区域。刻画该区域的哈密顿轨线及公共能级在对角线处如何接合，包括分离多项式在碰撞处有重根的情况。\n\n取 $x=-w/2$、$y=w^2/4-z$、$s=p_w-xp_z$、$v=p_z$。对角线对应 $y=0$，不同实根区域对应 $y>0$，非实根区域对应 $y<0$。令\n$$G(x,y)=c'(x)+\\frac{c^{(3)}(x)}6y+\\frac{c^{(5)}(x)}{120}y^2,\\qquad C(x,y)=c(x)+\\frac{c''(x)}2y+\\frac{c^{(4)}(x)}{24}y^2.$$\n整个公共能级及其相空间子空间拓扑的候选模型为\n$$sv=E-G(x,y),\\qquad s^2+yv^2=2\\bigl(xE-J-C(x,y)\\bigr).$$\n证明该坐标变换把原始流化为 $\\dot x=-v/2$、$\\dot y=-s$、$\\dot s=G_x/2$、$\\dot v=G_y$。在 $y=0$ 上，模型应由满足 $s\\ne 0$、$s^2=2P(x)$、$sv=E-c'(x)$ 的点，以及满足 $s=0$、$P(x)=0$、$E=c'(x)$ 的点组成。后一种情况下 $v$ 可取任意实数。\n\n证明上述模型在完整相空间中的接合判据。公共能级的三角部分的闭包与 $y=0$ 的交集，恰是模型中满足 $x\\in I$ 的对角线点。这样的点也属于同一公共能级的非实根部分的闭包，当且仅当下列条件至少成立一条。\n\n- $s\\ne 0$。\n- $c''(x)<0$ 且 $v^2=-c''(x)$。\n- $c''(x)=0$，并且 $c^{(3)}(x)\\ne 0$、$c^{(4)}(x)=0$、$v=0$ 三者至少成立一条。\n\n证明三角部分的任意轨线如果在有限原始哈密顿时间趋向 $(\\lambda_1,\\lambda_2)=(a,a)$，就有有限的相空间极限，且在同一公共能级上沿任一时间方向都有唯一的局部延续。给出每个对角线相点的接触行为。令碰撞时刻为 $t=0$，按正向哈密顿时间计时，并在碰撞相点评价以下条件。$y(t)$ 的候选首项如下。\n\n- $s\\ne 0$ 时为 $-st$。\n- $s=0$、$c''(x)\\ne 0$ 时为 $-c''(x)t^2/4$。\n- $s=c''(x)=0$ 且 $c^{(3)}(x)\\ne 0$ 时，若 $v\\ne 0$ 则为 $c^{(3)}(x)vt^3/24$，若 $v=0$ 则为 $(c^{(3)}(x))^2t^4/576$。\n- $s=c''(x)=c^{(3)}(x)=0$ 且 $v\\ne 0$ 时，若 $c^{(4)}(x)\\ne 0$ 则为 $-c^{(4)}(x)v^2t^4/192$，若 $c^{(4)}(x)=0$ 则为 $c^{(5)}(x)v^3t^5/1920$。\n- $s=v=c''(x)=c^{(3)}(x)=0$ 时轨线局部静止。\n\n首项 $kt^n$ 指 $t$ 通过非零时刻趋向零时 $y(t)/t^n\\to k$。首项的符号和阶数区分穿越与相切，并确定延续轨线位于对角线的哪一侧。",
+          "title": "科特韦格–德弗里斯约化在特征值碰撞处的轨线与刘维尔纤维延续",
+          "value": "判定轨线在特征值碰撞时能否延续以及如何延续，并刻画刘维尔纤维各部分在原始相空间中的接合。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexey V. Bolsinov",
+          "Andrey Yu. Konyaev",
+          "Vladimir S. Matveev"
+        ],
+        "locator": "Section Four point Two, Problem Nine, printed page Thirty. The real separation equations and Figure Seven are on the preceding pages.",
+        "path": "README.md",
+        "prior_credit": "Bolsinov, Konyaev and Matveev posed the diagonal continuation question and supplied the companion-coordinate Hamiltonian, the separated equations and the admissible-region diagram in the cited preprint.",
+        "revision": "e5a73a33c6a3b8348799897786bdb4d8b40973d8",
+        "sha256": "1168a1b8561a47eb422ff231a59be074f1911155fc8945ddf9001e0c65d0c354"
+      },
+      "state": "preparing",
+      "target_digest": "183208cab5c5238a9c7dc6bb9d3a988a5f58ec698d800c9795b05f14c5bb34af"
+    }
+  }
 }

@@ -24,6 +24,30 @@
           "value": "判定轨线在特征值碰撞时能否延续以及如何延续，并刻画刘维尔纤维各部分在原始相空间中的接合。"
         }
       },
+      "review": {
+        "boundary_cases": "The statement allows zero shifted momentum, repeated separation roots, zero retained momentum, high-order contact, and stationary trajectories. Both orientations of the original time parameter are covered.",
+        "correspondence": {
+          "conclusion": "The target gives a global chart and level identification, a diagonal membership test, the real and nonreal closure attachments, finite-time continuation and its contact profile. The trajectory crosses or touches according to the established order and coefficient in the proposed description.",
+          "correspondence": "The chart carries both original integrals and the original Hamiltonian equations. The triangle uses the two ordered real roots in a common maximal admissible interval, and the local conclusions are taken in full phase space on the same level.",
+          "definitions": "Pages twenty-seven to twenty-nine define the canonical companion-coordinate system and the real separated levels. The midpoint, discriminant height and shifted momentum put those same data into a regular real phase chart.",
+          "hypotheses": "The scope is the two-degree-of-freedom Korteweg–de Vries reduction with a monic quintic having five distinct real roots. The integral values are arbitrary, and the separation polynomial can have repeated roots.",
+          "reviewer": "site-review-B7wsY7YkFEayZM4cx6_5J4pkJSgSFdd_p1K2jY9LrJU",
+          "scope": "This is a proposed local answer to the trajectory and foliation questions at the discriminant diagonal. The neighboring questions concern singular levels, bifurcations, whole-region projections or the topology of fibers away from the diagonal.",
+          "source_statement": "Section Four point Two, Problem Nine, on printed page thirty asks what happens to a trajectory in the triangular zone when it hits the diagonal and what happens to the Liouville foliation there. The next sentence points to the original coordinates."
+        },
+        "dependencies": "The correspondence uses the companion matrix and Hamiltonians on pages twenty-seven and twenty-eight, the squared separated momenta and Figure Seven on page twenty-nine, and the original-coordinate suggestion after Problem Nine. The Lean file imports Mathlib.",
+        "domains": "Positions, momenta, level values, and original time are real. Negative height denotes a real phase point with nonreal conjugate companion eigenvalues. All closures use ordinary real phase topology.",
+        "evidence": {
+          "audit_sha256": "0af421da838bf55c9847996f9a9e56751f5f26cf2b90cb7e12668ffd24a724c1",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2379a726253a5e304228895e9f334ea200b90a2eb2ccc1cd2e027578dcbd292f"
+        },
+        "nonvacuity": "A real monic polynomial with five distinct real roots meets the setup. The separation polynomial has a positive negative-direction tail, and positive separation values yield nonzero shifted momenta on the diagonal model.",
+        "preparer": "site-publication-e5a73a33c6a3b8348799897786bdb4d8b40973d8",
+        "reviewer": "site-review-B7wsY7YkFEayZM4cx6_5J4pkJSgSFdd_p1K2jY9LrJU",
+        "source_sha256": "1168a1b8561a47eb422ff231a59be074f1911155fc8945ddf9001e0c65d0c354",
+        "target_digest": "183208cab5c5238a9c7dc6bb9d3a988a5f58ec698d800c9795b05f14c5bb34af"
+      },
       "source": {
         "authors": [
           "Alexey V. Bolsinov",
@@ -36,7 +60,7 @@
         "revision": "e5a73a33c6a3b8348799897786bdb4d8b40973d8",
         "sha256": "1168a1b8561a47eb422ff231a59be074f1911155fc8945ddf9001e0c65d0c354"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "183208cab5c5238a9c7dc6bb9d3a988a5f58ec698d800c9795b05f14c5bb34af"
     }
   }

@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The assumptions concern the roots of the potential polynomial itself. The affine modification used for separation can have repeated roots, and the polynomial chart and Hamiltonian include zero discriminant.",
+      "clause": "original-system",
+      "conclusion": "The original Hamiltonian uses the positive coefficient of the companion matrix and the second integral subtracts the coefficient of the identity. The original field differentiates this Hamiltonian in canonical coordinates.",
+      "definitions": "The companion matrix has trace minus w and determinant z. Its shifted square is y times the identity, so reduction of the original matrix polynomial gives the two scalar potentials used in H and F.",
+      "dependencies": "The matrix identity and integrals appear on pages twenty-seven and twenty-eight. The separated squares on page twenty-nine fix the signs and levels used in the later clauses.",
+      "hypotheses": "Section four point one supplies the canonical two-degree-of-freedom system. Section four point two fixes the denominator polynomial at one and the potential to a monic quintic with five distinct real roots.",
+      "nonvacuity": "A product of five distinct real monic linear factors satisfies the potential assumptions, and the canonical phase space is the full real four-dimensional product.",
+      "quantifiers": "The outer binder ranges over every real monic quintic that admits five distinct real roots. The two levels are universally bound in the subsequent model.",
+      "scope_and_credit": "The system, notation for the Hamiltonian and separation construction come from Bolsinov, Konyaev and Matveev. The polynomial expressions in flat coordinates are the present formalization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There is no square-root denominator in the chart or field, so the same equations apply on the diagonal and on either side of it. Reversing time multiplies all four components by minus one.",
+      "clause": "chart-and-flow",
+      "conclusion": "Continuity and the two inverse identities give the ambient homeomorphism. Both directions of the flow equivalence use the four components of the transformed Hamiltonian vector field.",
+      "definitions": "The chart uses the eigenvalue midpoint and one quarter of the discriminant, shifts the w momentum and retains the z momentum. The inverse recovers both positions and both original momenta.",
+      "dependencies": "The matrix remainder is the sum of the even part and the odd part times the shifted companion matrix. The chain rule in canonical coordinates gives the transformed derivatives.",
+      "hypotheses": "The chart uses the polynomial potentials from the quintic setup. The flow condition uses ordinary derivatives at times in an open set, with unit multiplier giving original Hamiltonian time.",
+      "nonvacuity": "The two charts are inverse on all real quadruples and the formulas include phase points with zero, positive and negative discriminant.",
+      "quantifiers": "The chart inverse identities hold for every real phase point. The flow equivalence is quantified over every real time multiplier, every phase curve and every open time domain.",
+      "scope_and_credit": "Page thirty explicitly asks whether the blow-up comes from the coordinates and suggests using the original coordinates. The displayed chart and the transformed field specify the candidate answer.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero shifted momentum, the level forces a separation root and equality of energy with the first potential derivative. The retained momentum is free on that diagonal line.",
+      "clause": "level-and-diagonal-model",
+      "conclusion": "Membership in the original fiber is equivalent to membership in the flat model under the chart. At zero height, membership is equivalent to the two displayed alternatives for the shifted momentum.",
+      "definitions": "The original level is the intersection of the two integral level sets. The flat model is the simultaneous solution set of the product equation and the quadratic momentum equation.",
+      "dependencies": "In the chart the original energy is the momentum product plus the odd potential part. Substituting that energy into the second integral yields the quadratic momentum equation.",
+      "hypotheses": "The potential and phase space are those of the first clause. The extra hypothesis for the diagonal characterization is exactly zero height.",
+      "nonvacuity": "The level at any given original phase point contains its chart image. For a prescribed diagonal center one can select the energy as the first derivative and the second level value to make the separation expression vanish.",
+      "quantifiers": "Every pair of real integral values and every phase point are covered. At zero height the displayed equivalence quantifies over all shifted and retained momenta.",
+      "scope_and_credit": "This is the proposed original-phase-space level model for the foliation part of Problem Nine. The source gives the commuting integrals and the separation level equations.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Endpoints where the separation polynomial vanishes remain admissible, and it can have repeated roots. Singleton components cannot form a triangle of two distinct eigenvalues.",
+      "clause": "level-and-triangle-quantifiers",
+      "conclusion": "The antecedent for the geometric and trajectory conclusions is exactly the triangular part of the specified common level in the ordered real region.",
+      "definitions": "The flat triangle is the part of the level with positive height and with the midpoint plus and minus the square root of height both in the same admissible interval.",
+      "dependencies": "The paper gives the ordered roots in equation twenty-eight and the two separated squares on page twenty-nine. With the flat chart the two roots are the midpoint plus and minus the square root of the height.",
+      "hypotheses": "An admissible interval lies in the nonnegative set of the separation polynomial and contains an increasing pair. Convexity over the real numbers expresses that it is an interval.",
+      "nonvacuity": "The negative leading term of the separation polynomial gives a positive tail at sufficiently negative arguments. Nontrivial maximal intervals exist, and the real separated squares supply phase points over strictly ordered admissible pairs.",
+      "quantifiers": "The energy and second integral are arbitrary real constants. The later closure and continuation assertions apply to every nontrivial interval maximal under inclusion among admissible intervals.",
+      "scope_and_credit": "Figure Seven and Problem Nine give the ordered triangular zone. The maximal-interval definition states its boundary convention explicitly for all levels.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The set formulation includes endpoints and possible multiple separation roots belonging to the interval. Center membership alone does not replace membership in the diagonal model.",
+      "clause": "real-attachment",
+      "conclusion": "The equality gives necessity and sufficiency for a diagonal phase point to be an accumulation point of the ordered real triangular portion of that level.",
+      "definitions": "The left side intersects the ambient closure of the triangular part with the zero-height hyperplane. The right side contains exactly the model points of height zero whose centers lie in the interval.",
+      "dependencies": "The ambient closure is in the real four-dimensional phase space equipped with its product topology. The chart homeomorphism translates this closure back to the original phase coordinates.",
+      "hypotheses": "Both portions use the same prescribed real common level and the same maximal interval of nonnegative separation polynomial.",
+      "nonvacuity": "A center with positive separation value has two finite shifted momenta determined by the diagonal equation, and the first model equation fixes their corresponding retained momenta.",
+      "quantifiers": "The equality is asserted for every real pair of levels and every qualifying maximal interval, using equality of sets of phase points.",
+      "scope_and_credit": "The equality is the candidate real-side attachment statement for the original foliation question on page thirty.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The signs and disjunction include the case of a repeated separation root. Both signs of the retained momentum are considered when its square is fixed.",
+      "clause": "nonreal-attachment",
+      "conclusion": "The three alternatives cover nonzero shifted momentum, negative second derivative with the prescribed squared retained momentum, and zero second derivative with the stated disjunction on higher derivatives or momentum.",
+      "definitions": "The nonreal portion is the part of the same real phase-space model with negative height. The second through fourth derivatives are evaluated at the center of the tested diagonal point.",
+      "dependencies": "The derivative tests use ordinary polynomial derivatives and compare closure in the same chart as the real attachment. The negative sign in the second branch agrees with the frozen statement.",
+      "hypotheses": "The starting point lies on the interval diagonal and the closure uses the same energy and second integral. No transversality or simple-root condition is assumed.",
+      "nonvacuity": "Diagonal points with positive separation value have nonzero shifted momentum, so the first branch has admissible inputs. The other branches apply on the zero-momentum diagonal locus when their derivative conditions hold.",
+      "quantifiers": "For every qualifying maximal interval and every point of its diagonal model, membership in the closure of the nonreal portion is stated as an equivalence.",
+      "scope_and_credit": "This proposed test answers the local interface with the nonreal portion in Problem Nine. Problem Ten separately asks for projections of connected components in the open nonreal region.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The continuation requires no bounded-momentum premise and treats both orientations of original time. The contact test re-centers at the hit and converts back to forward Hamiltonian time.",
+      "clause": "finite-time-continuation",
+      "conclusion": "The conclusion supplies the diagonal endpoint and a two-sided local solution through it on the same level. It agrees with the incoming germ and any other such solution shares the endpoint and local germ.",
+      "definitions": "The two one-sided configuration limits are zero height and the specified midpoint. This is equivalent to the two ordered real eigenvalues approaching the same finite value.",
+      "dependencies": "The local-flow predicate includes the value at the hit, genuine derivatives on an open neighborhood and preservation of level membership. Continuity and incoming germ agreement give the finite phase-space limit.",
+      "hypotheses": "On the open incoming time interval the curve satisfies the flat Hamiltonian field with sign multiplier and stays in the triangular component of the same prescribed model.",
+      "nonvacuity": "The claim is conditional on a finite configuration collision. Positive separation values allow diagonal points with nonzero shifted momentum, where the proposed transverse profile describes an incoming real side.",
+      "quantifiers": "The implication covers each qualifying interval, either time orientation, any finite endpoint and proposed center, any positive incoming time radius and any curve satisfying the antecedent.",
+      "scope_and_credit": "This is the formal local trajectory answer proposed for the first part of Problem Nine. The paper asks what happens if a trajectory hits the diagonal.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The hypothesis permits every zero-height phase point in the model, including stationary points and points with zero shifted momentum or zero retained momentum.",
+      "clause": "diagonal-flow",
+      "conclusion": "The existential clause gives the local on-level curve. The universal clause gives the contact description and equality near zero of any two local curves through the point.",
+      "definitions": "The local-flow predicate fixes the curve value at the specified time and requires the signed field and level membership on an open interval about that time.",
+      "dependencies": "The smooth transformed Hamiltonian vector field supplies the local flow problem. Eventual equality in the two-sided neighborhood filter encodes equality of germs.",
+      "hypotheses": "This is the forward original-time flow, centered at time zero, through a diagonal point on the specified level.",
+      "nonvacuity": "Whenever the separation value is positive at a center, the diagonal level equations give points with nonzero shifted momentum, so the domain of the local statement is substantive.",
+      "quantifiers": "At every zero-height point of every fiber model the proposition supplies a local Hamiltonian curve. The contact and uniqueness obligations apply to every such curve.",
+      "scope_and_credit": "Problem Nine asks about the local behavior of original trajectories at collision. The quantification over all diagonal phase points makes the proposed description explicit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The fourth-order cases use different derivative and momentum conditions. The fifth derivative of a monic quintic is nonzero, and the fully stationary branch requires local equality of the whole phase point.",
+      "clause": "contact-orders",
+      "conclusion": "The orders and coefficients match the seven alternatives, including the positive square coefficient when the third derivative is nonzero and the retained momentum vanishes.",
+      "definitions": "A leading term uses the height divided by the indicated power of time, with the limit taken in the punctured neighborhood of zero. Stationarity is eventual equality with the phase point.",
+      "dependencies": "The contact predicate is invoked for diagonal forward local solutions and for the continuation after the conversion to forward time. A nonzero leading coefficient and the parity of its order give the local side behavior.",
+      "hypotheses": "Branch conditions are evaluated at the diagonal point and use vanishing or nonvanishing of the shifted momentum, retained momentum and the specified derivatives of the potential.",
+      "nonvacuity": "The cases exhaust the possible zero tests. On a diagonal fiber with zero shifted momentum and vanishing second derivative, the retained momentum can still vary freely.",
+      "quantifiers": "For each diagonal phase point, the contact predicate is a conjunction of implications and is required for every forward local solution at that point.",
+      "scope_and_credit": "The contact coefficients are assertions of the frozen local description, grounded in the Hamiltonian specified in the paper. The three authors are credited with the question and original equations.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2379a726253a5e304228895e9f334ea200b90a2eb2ccc1cd2e027578dcbd292f",
+  "repository": "lean4human/L4H-20261212-021825-E261-KortewegDeVriesEigenvalueCollisionContinuation",
+  "reviewer_operation": "site-review-B7wsY7YkFEayZM4cx6_5J4pkJSgSFdd_p1K2jY9LrJU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The three authors pose the trajectory and foliation questions together in Problem Nine on page thirty of the fixed first preprint. The manuscript treats both at the same repeated-eigenvalue diagonal for the companion Hamiltonian on pages twenty-seven and twenty-eight and the triangular zone of Figure Seven. It keeps all common levels and the nontrivial maximal admissible intervals, including repeated separation roots. The Lean chart transports the level and Hamiltonian field, states the geometric attachments as equality and equivalence, and states finite-time extension and germ uniqueness in both time orientations with the proposed local contact behavior. The chapter three soliton example and the separately numbered rational lower-zero wall question have distinct settings and do not supply these results.",
+  "source_digest": "1168a1b8561a47eb422ff231a59be074f1911155fc8945ddf9001e0c65d0c354",
+  "target_id": "proposition"
+}
